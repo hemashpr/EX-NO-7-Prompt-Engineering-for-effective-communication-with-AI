@@ -11,7 +11,7 @@ The main purpose of prompt engineering is to guide artificial intelligence model
 1. Zero-Shot Prompting
 You give the AI a direct task or question with no background examples, relying entirely on its pre-trained knowledge.
 Example:
-“Summarize this article in three bullet points.”
+“Summarize this article in three bullet points.” 
 2. Few-Shot Prompting
 You provide a small number of input-output examples inside the prompt to teach the AI the exact pattern, tone, or style you want. One-shot uses a single example, while multi-shot uses several.
 Example:
