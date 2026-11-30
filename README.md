@@ -65,6 +65,8 @@ The following sample prompts and outputs demonstrate the stated goals of prompt 
 
 **Goal demonstrated:** The prompt limits the answer to supplied information and prevents an unsupported date from being invented.
 
+![Output 1: Improve accuracy](images/output-1-accuracy.svg)
+
 ### Output 2: Control Tone and Format
 
 **Prompt:**
@@ -78,6 +80,8 @@ The following sample prompts and outputs demonstrate the stated goals of prompt 
 - Adding useful context and constraints can make the response more relevant.
 
 **Goal demonstrated:** The prompt controls audience, tone, format and length.
+
+![Output 2: Control tone and format](images/output-2-tone-format.svg)
 
 ### Output 3: Handle a Complex Task
 
@@ -93,6 +97,8 @@ The following sample prompts and outputs demonstrate the stated goals of prompt 
 
 **Goal demonstrated:** The task is separated into smaller calculations before presenting the final result.
 
+![Output 3: Handle a complex task](images/output-3-complex-task.svg)
+
 ### Output 4: Bridge a Vague Input
 
 **Prompt:**
@@ -104,6 +110,8 @@ The following sample prompts and outputs demonstrate the stated goals of prompt 
 “Create a 7-day study plan for [subject]. I can study for 2 hours each day. Divide each session into focused study, practice questions and revision. Include a daily checklist and a short review at the end of each day.”
 
 **Goal demonstrated:** A broad request is converted into a structured instruction with clear constraints.
+
+![Output 4: Bridge a vague input](images/output-4-vague-input.svg)
 
 ### Output 5: Few-Shot Prompting
 
@@ -128,6 +136,8 @@ Label:”
 
 **Goal demonstrated:** The example teaches the model the expected input-output pattern.
 
+![Output 5: Few-shot prompting](images/output-5-few-shot.svg)
+
 ### Output 6: Role-Based Prompting
 
 **Prompt:**
@@ -140,6 +150,8 @@ Label:”
 
 **Goal demonstrated:** The assigned role guides the explanation toward a beginner-friendly teaching style.
 
+![Output 6: Role-based prompting](images/output-6-role-based.svg)
+
 ## APPLICATION PROMPTS
 
 ### 1. Travel Guide
@@ -149,6 +161,8 @@ Label:”
 **Sample output:**
 
 “Choose museums that match your interests and check their official websites for current opening days, ticket prices and access information before visiting. Organize the visit by location to reduce travel time.”
+
+![Application output 1: Travel guide](images/application-1-travel.svg)
 
 ### 2. Email Marketing
 
@@ -171,6 +185,8 @@ Try the student planner now.
 Best,  
 The Student Planner Team
 
+![Application output 2: Email marketing](images/application-2-email.svg)
+
 ### 3. Storytelling
 
 **Prompt:** “Act as a storyteller. Write an engaging short story about perseverance.”
@@ -186,6 +202,8 @@ He kept practicing.
 On the day of the match, his team needed one final run. Arun stepped forward, remembered every evening on the ground, and hit the ball past the fielders.
 
 His team won, but Arun remembered something more important: progress had begun long before anyone applauded.
+
+![Application output 3: Storytelling](images/application-3-story.svg)
 
 ## CORE TAKEAWAYS
 
